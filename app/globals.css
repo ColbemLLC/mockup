@@ -865,6 +865,10 @@ input[type="search"]::-webkit-search-results-decoration {
 	display: hidden;
 }
 
+.dark .maintenance-illustration {
+	filter: grayscale(1) brightness(1.7) contrast(3);
+}
+
 /* Code blocks — flat near-black, sharp edges, no gradients */
 .dark .shiki {
 	background-color: #050505 !important;

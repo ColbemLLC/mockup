@@ -63,7 +63,7 @@ export default function Page() {
 							height={36}
 							unoptimized
 							priority
-							className="rounded-nav ring-1 ring-foreground/15"
+							className="rounded-nav"
 						/>
 						<span className="font-[family-name:var(--font-instrument-serif)] text-3xl leading-none">
 							Colbe
@@ -95,7 +95,7 @@ export default function Page() {
 						height={606}
 						priority
 						unoptimized
-						className="h-auto w-40 sm:w-48"
+						className="maintenance-illustration h-auto w-40 sm:w-48"
 					/>
 
 					<div className="flex max-w-xl flex-col items-center gap-4 lg:items-start">
