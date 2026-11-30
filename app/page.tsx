@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 import { ArrowClockwise, ArrowUpRight } from "@phosphor-icons/react";
 import { HalftoneBackground } from "@/app/animation/halftone-bg";
 
-// Mon 30 Nov 2026, 4:00 PM CAT (UTC+2)
-const RELEASE = new Date("2026-11-30T16:00:00+02:00").getTime();
+// Sat 5 Dec 2026, 9:00 PM CAT (UTC+2)
+const RELEASE = new Date("2026-12-05T21:00:00+02:00").getTime();
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
@@ -111,7 +111,7 @@ export default function Page() {
 						) : (
 							<p className="max-w-md text-base leading-relaxed text-muted-foreground sm:text-lg">
 								Nothing is lost. We&apos;re making Colbe better and we&apos;ll
-								be back on November 30 at 4:00 PM CAT.
+								be back on December 5 at 9:00 PM CAT.
 							</p>
 						)}
 					</div>
