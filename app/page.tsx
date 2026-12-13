@@ -106,7 +106,7 @@ export default function Page() {
 
 						{done ? (
 							<p className="max-w-md text-xl font-medium sm:text-2xl">
-								Please wait! The launch will begin shortly
+								Come Back Soon! We're still working.
 							</p>
 						) : (
 							<p className="max-w-md text-base leading-relaxed text-muted-foreground sm:text-lg">
